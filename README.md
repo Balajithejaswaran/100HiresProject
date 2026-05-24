@@ -33,3 +33,4 @@ New Project from 100Hires
 - Learned about GitHub repositories
 - Learned how to connect GitHub with Cursor
 - Learned what is Cursor IDE and its uses, from which learned what is an IDE, VS Code.
+- Learned basic git commands like add, commit and push from chat cpt.
